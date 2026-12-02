@@ -5,7 +5,7 @@ Reuses the 25.11. tooling (theirdir_run / theirdir_lib / theirdir_judge / theird
     python leakfree_run.py check                    # LOCAL, free: rebuild the 10 dummies, cosine gate, orthogonality
     python leakfree_run.py pod --usd-per-h 2.09     # RENTED pod only (started by a pod-guard script, not in this copy):
                                                     #   gates -> baseline + real (judged, moving-baseline check)
-                                                    #   -> 10 orthogonal dummies GENERATED only (judged at home)
+                                                    #   -> 10 orthogonal dummies GENERATED only (judged locally afterwards)
     python leakfree_run.py judge                    # LOCAL: ONE Haiku Batch for the 10 dummy arms
     python leakfree_run.py kappa                    # LOCAL: Gemini vs Haiku on the sample fixed before the run (C4)
     python leakfree_run.py report                   # LOCAL, free: numbers, bars C1-C4, verdict -> summary.json

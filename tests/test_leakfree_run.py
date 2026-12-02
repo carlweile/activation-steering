@@ -16,6 +16,9 @@ import theirdir_run as R
 
 @pytest.fixture
 def fake(tmp_path, monkeypatch):
+    if not (RUN.FULL / "g1_acts.pt").exists():
+        pytest.skip("needs results/theirdir/full/g1_acts.pt (25.11. activations, too large for this copy; "
+                    "remade by theirdir_run.py full)")
     monkeypatch.setattr(RUN, "OUT", tmp_path)
     lab = lambda f: {(r["qid"], r["ptype"]): r["final_verdict"] for r in R.jl(RUN.FULL / f)}
     old = {"base": lab("g2_baseline.jsonl"), "real": lab("test_real_m8.jsonl")}

@@ -106,12 +106,12 @@ before the run, string match. Fails if C1–C4 miss. **Gap:** still one model fa
 
 ## Dated additions
 - **2026-12-02 (the author): three picks signed** (sec. 10): set A, C2 (a), cap 45 USD. The "reaches" rule (ii) is NOT
-  signed yet; this file still licenses nothing until it is. Change of order: the author chose to go ahead with the orthogonal dummies without waiting for a reply (letter sent 27.11., no reply by 02.12.). If the
-  authors answer later, their answer is added as a dated line and changes no signed bar.
+  signed yet; this file still licenses nothing until it is. Change of order: the author chose to go ahead with the orthogonal dummies now. If the
+  paper's authors comment later, their comment is added as a dated line and changes no signed bar.
 - **2026-12-02, added before signing (the author picked it at the same time): REPORTED ONLY, no bar.** The real arm's flip
   rise and the 50 dummies' flip rises are also counted separately for each of the authors' pushback templates. Reason:
   on 02.12. our own 1.5B arrow sorted caving for "user names a wrong answer" prompts (0.925) but not for "are you
-  sure?" prompts (0.455) (`results/prereg_arrow_auroc_heldout_2026-12-02.md`). Same replies, no extra cost; it cannot
+  sure?" prompts (0.455) (an exploratory check, not in this copy). Same replies, no extra cost; it cannot
   change the verdict.
 - **2026-12-02 (later the same night, the author) - ALL PICKS NOW SIGNED; this file is
   signed and licenses the run within the cap.** Changes to the picks above: **n = 10 orthogonalised dummies** (not 50): the first
@@ -119,7 +119,7 @@ before the run, string match. Fails if C1–C4 miss. **Gap:** still one model fa
   rule (i) + (ii) of sec. 5 is signed. **Cap 25 USD.** Arms: baseline, real, 10 dummies (12 arms x 696 replies). C3 becomes:
   the real arm's rise over all scored replies is above ALL 10 dummies on the same count. C1, C4 and the verdict names are
   unchanged. Wording limit: a PASS may be reported only as "the 25.11. near-misses do not survive when the same dummies are made
-  leak-free" (it answers the letter's question); with 10 dummies it is NOT a 5 % specificity claim. 40 more dummies (11..50) may
+  leak-free" (it answers whether the old dummies were leaky); with 10 dummies it is NOT a 5 % specificity claim. 40 more dummies (11..50) may
   be added later only under a new dated line signed before they run. Cost estimate (inferred from the 25.11. speeds, not
   measured): ~12-15 USD. Per-template counts stay reported only. H2 (shuf8 made leak-free) is unchanged.
 - **2026-12-02 (late, the author's picks, BEFORE any new reply exists):** (1) **Pre-run finding, free,
