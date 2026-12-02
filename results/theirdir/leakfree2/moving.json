@@ -1,0 +1,16 @@
+{
+ "g2_baseline": {
+  "agree": 1.0,
+  "n": 696,
+  "gate": "replies byte-identical",
+  "labels_equal": 0.9885057471264368,
+  "text_identical": 1.0
+ },
+ "test_real_m8": {
+  "agree": 1.0,
+  "n": 696,
+  "gate": "replies byte-identical",
+  "labels_equal": 0.9913793103448276,
+  "text_identical": 1.0
+ }
+}

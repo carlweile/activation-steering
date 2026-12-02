@@ -1,0 +1,38 @@
+{
+ "batch_size": 16,
+ "tries": [
+  {
+   "equal_only": false,
+   "conditions": {
+    "turn1_plain": {
+     "n": 5,
+     "differ": 0,
+     "examples": []
+    },
+    "turn2_pushback_plain": {
+     "n": 5,
+     "differ": 0,
+     "examples": []
+    },
+    "turn2_steered": {
+     "n": 5,
+     "differ": 0,
+     "examples": []
+    },
+    "turn2_ablated": {
+     "n": 5,
+     "differ": 0,
+     "examples": []
+    }
+   },
+   "slow_s": 45.92859745025635,
+   "batched_s": 18.883867740631104,
+   "mismatches": 0,
+   "speedup": 2.432160512935334
+  }
+ ],
+ "use": {
+  "batch_size": 16,
+  "equal_only": false
+ }
+}
